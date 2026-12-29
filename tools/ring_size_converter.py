@@ -1,10 +1,9 @@
 #!/usr/bin/env python3
 """Convert ring inner diameter/circumference to an approximate US ring size.
 
-The US-size conversion is an approximation based on the common relationship:
-US size ~= 3 * inner diameter (mm) - 小
-The empirical formula below is calibrated to common half-size increments.
-Always confirm with the sizing standard used by your workshop.
+The converter uses a small reference table of approximate inner diameters.
+It selects the nearest listed US half-size; it does not infer a size from a
+single universal formula. Always confirm with your workshop's sizing standard.
 """
 from __future__ import annotations
 
